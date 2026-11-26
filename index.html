@@ -6,6 +6,7 @@
 <title>Happy 18th Birthday, My Heart</title>
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
 <style>
 :root{--gold:#FFD700;--red:#D50000;--rose:#FF1744;--burg:#4A000B;--card:rgba(45,0,10,.75);--txt:#FFF0F2;--soft:#FFCDD2}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
@@ -176,6 +177,119 @@ body.soft .glass{background:transparent;box-shadow:none;border-color:rgba(255,21
 .hugging .c{animation:beat .6s infinite alternate}
 @keyframes beat{to{transform:scale(1.5)}}
 .throne{font-size:3.2rem;margin:10px 0}
+
+/* =========================================
+   RESPONSIVE PATCH
+   Keeps the original content and functionality
+   while improving small-screen layout.
+   ========================================= */
+
+/* MOBILE PHONES AND SMALL TABLETS */
+@media screen and (max-width: 619px) {
+
+    .step {
+        width: 100%;
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .glass {
+        padding: 22px 14px;
+    }
+
+    /* Cherished moments photo popup */
+    .cmbox {
+        width: min(100%, 430px);
+        height: min(78svh, 620px);
+        flex-direction: column;
+    }
+
+    .cmbox img {
+        width: 100%;
+        height: 48%;
+        min-height: 0;
+        object-fit: cover;
+    }
+
+    .cmn {
+        flex: 1;
+        min-height: 0;
+        overflow-y: auto;
+        padding: 14px 16px;
+    }
+
+    .cmn h3 {
+        font-size: 1.7rem;
+    }
+
+    .cmn p {
+        font-size: 1.05rem;
+        line-height: 1.45;
+    }
+
+    /* Full-size photo viewer */
+    #lb {
+        padding: 16px;
+    }
+
+    #lb img {
+        max-width: 92vw;
+        max-height: 70svh;
+        object-fit: contain;
+    }
+
+    #lb p {
+        text-align: center;
+        font-size: 1.15rem;
+    }
+
+    /* Birthday video */
+    .vbox video {
+        max-height: 60svh;
+    }
+
+    /* Birthday letter */
+    .letter {
+        overflow-wrap: anywhere;
+        font-size: 1.08rem;
+        line-height: 1.7;
+    }
+
+    /* Comfortable touch targets */
+    .btn,
+    .back,
+    .yn button,
+    .abtn {
+        min-height: 44px;
+    }
+}
+
+/* VERY SMALL PHONES */
+@media screen and (max-width: 380px) {
+
+    .step {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .glass {
+        padding: 19px 12px;
+    }
+
+    .cmn {
+        padding: 12px;
+    }
+
+    .cmn h3 {
+        font-size: 1.5rem;
+    }
+
+    .letter {
+        padding: 15px 12px;
+        font-size: 1rem;
+    }
+}
+
 </style>
 </head>
 <body>
